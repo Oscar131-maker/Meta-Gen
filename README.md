@@ -2,6 +2,11 @@
 
 Aplicación web para generar Meta Tags (Titles y Descriptions) optimizados para SEO utilizando IA (OpenAI y Anthropic) y datos de la SERP (SerperDev).
 
+## Capturas
+
+![Vista 1](docs/shot-1.png)
+
+
 ## Estructura del Proyecto
 
 - `dev/backend`: Código del servidor FastAPI y utilidades (Scraper, LLM, Serper).
