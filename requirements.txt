@@ -10,4 +10,5 @@ openai
 anthropic
 sqlalchemy
 psycopg2-binary
+psycopg[binary]
 python-multipart
